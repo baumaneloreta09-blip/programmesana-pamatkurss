@@ -9,6 +9,8 @@ Autors: **Loreta Baumane**
 ## Licence 
 Šis projekts izmanto MIT licenci.
 
+## Secinājumi
+
 str = "a" - "5"
 int = "b" - 5
 float = "c" - 5.5
@@ -30,6 +32,7 @@ print(17 // 5) -> 3
 print(17 % 5) -> 2
 
 print(2 ** 3) -> 8
+
 **17 dalīts ar 5 ir 3 pilnas reizes un 2 pāri**
 
 print(f"Vidēji {videji} somas") manā datorā paliek 1 cipars aiz komata -> 3,4
