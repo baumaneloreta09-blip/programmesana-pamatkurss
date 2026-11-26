@@ -40,3 +40,5 @@ print(f"Vidēji {videji} somas") manā datorā paliek 1 cipars aiz komata -> 3,4
 print(f"Vidēji {videji:.1f} somas") paliek 1 ciars aiz komata (teorētiski un praktiski)
 
 **ko dara :.1f figūriekavās?** -> pasaka, ka skaitlis ir jānoapaļo un jāparāda tieši ar vienu ciparu aiz komata.
+
+**Pylint** man ieteica nomainīt mainīgo nosaukumus uz UPPER-CASE naming style. (piem. speletaja_vards -> SPELETAJA_VARDS)
