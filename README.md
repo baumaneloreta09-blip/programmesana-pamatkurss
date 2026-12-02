@@ -42,3 +42,8 @@ print(f"Vidēji {videji:.1f} somas") paliek 1 ciars aiz komata (teorētiski un p
 **ko dara :.1f figūriekavās?** -> pasaka, ka skaitlis ir jānoapaļo un jāparāda tieši ar vienu ciparu aiz komata.
 
 **Pylint** man ieteica nomainīt mainīgo nosaukumus uz UPPER-CASE naming style. (piem. speletaja_vards -> SPELETAJA_VARDS)
+
+## Skaitļu duelīts: 
+- **Kā palaist 26.py** Atver '26.py' failu savā VS Code un nospied pogu *Run* augšējā stūrī.
+- **Formula:** 'rezultats = (speks ** 2) * veiksme + 10'
+- **Erganomika** Mans galds un krēsls ir pieāgoti, lai mugura būtu taisni, rokas brīvi, ērti atrastos uz gala virsmas un ekrāns būtu acu līmenī, kā arī redzi atpūtinu ik pēc 20 minūtēm. 
